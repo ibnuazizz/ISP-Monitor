@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface-lowest: #050505;
+  --color-surface-low: #09090b;
+  --color-surface: #121214;
+  --color-surface-high: #1c1c1e;
+  --color-surface-highest: #27272a;
+  --color-background: #050505;
+
+  --color-primary: #f4f4f5;
+  --color-primary-container: #ffffff;
+  --color-secondary: #34d399; /* Emerald-400 */
+  --color-secondary-container: #10b981; /* Emerald-500 */
+  --color-tertiary: #fbbf24; /* Amber-400 */
+  --color-error: #f87171; /* Red-400 */
+  --color-error-container: #991b1b; /* Red-800 */
+
+  --font-sans: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 9999px;
+  border: 2px solid #050505;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Bento Grid Gloom Overrides for Legacy CSS Hex Codes */
+
+body, html {
+  background-color: #050505 !important;
+  color: #f4f4f5 !important;
+}
+
+#root {
+  background-color: #050505 !important;
+}
+
+/* Map background containers to premium semi-transparent Bento cards */
+.bg-\[\#0b1326\],
+.bg-\[\#0f172a\] {
+  background-color: #050505 !important;
+}
+
+.bg-\[\#131b2e\],
+.bg-\[\#1e293b\],
+.bg-\[\#171f33\] {
+  background-color: rgba(20, 20, 23, 0.6) !important;
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(39, 39, 42, 0.7) !important;
+  border-radius: 1.75rem !important; /* Premium rounded curves matching Bento standard */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4) !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+/* Enhance hovers with light lift and subtle border glow */
+.bg-\[\#131b2e\]:hover,
+.bg-\[\#1e293b\]:hover,
+.bg-\[\#171f33\]:hover {
+  transform: translateY(-2px);
+  border-color: rgba(63, 63, 70, 0.8) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7), 0 0 1px 1px rgba(255, 255, 255, 0.05) inset !important;
+}
+
+/* Sidebar navigation background overrides (fully dark edge pane) */
+nav.bg-\[\#171f33\] {
+  background-color: #08080a !important;
+  border-right: 1px solid rgba(39, 39, 42, 0.7) !important;
+  backdrop-filter: none !important;
+}
+
+/* Header navbar background overrides */
+header.bg-\[\#0b1326\] {
+  background-color: rgba(5, 5, 5, 0.8) !important;
+  border-bottom: 1px solid rgba(39, 39, 42, 0.7) !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+/* Borders optimization */
+.border-\[\#3c494e\]\/30,
+.border-\[\#3c494e\]\/20,
+.border-\[\#3c494e\]\/40,
+.border-\[\#3c494e\]\/50,
+.border-\[\#3c494e\] {
+  border-color: rgba(39, 39, 42, 0.6) !important;
+}
+
+/* Normalize text colors to match white-on-dark slate look */
+.text-\[\#dae2fd\] {
+  color: #f4f4f5 !important;
+}
+
+.text-\[\#bbc9cf\],
+.text-\[\#bbc9cf\]\/50,
+.text-\[\#bbc9cf\]\/80 {
+  color: #a1a1aa !important; /* zinc-400 */
+}
+
+/* Override cyan/primary text colors to neat white / high-contrast */
+.text-\[\#a4e6ff\] {
+  color: #ffffff !important;
+}
+
+/* Custom rounded states for table rows and buttons */
+.rounded {
+  border-radius: 0.75rem !important;
+}
+
+tbody tr {
+  transition: all 0.2s ease !important;
+}
+
+tbody tr:hover {
+  background-color: rgba(39, 39, 42, 0.4) !important;
+}
+
+/* Standardize Primary CTA buttons to white pills as in Design HTML */
+.bg-\[\#00d1ff\] {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-radius: 9999px !important;
+  font-weight: 700 !important;
+  border: 1px solid #ffffff !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  font-family: "Space Grotesk", sans-serif !important;
+}
+
+.bg-\[\#00d1ff\]:hover {
+  background-color: #e4e4e7 !important;
+  border-color: #e4e4e7 !important;
+  color: #000000 !important;
+}
+
+/* Inactive button stylings */
+.bg-\[\#222a3d\], .bg-\[\#232a3f\] {
+  background-color: rgba(39, 39, 42, 0.4) !important;
+  border: 1px solid rgba(63, 63, 70, 0.4) !important;
+  color: #ffffff !important;
+  border-radius: 9999px !important;
+  font-family: inherit !important;
+}
+
+/* Quick KPI Progress/Status Bar overrides */
+.bg-\[\#ffda3f\], .bg-\[\#00d1ff\], .bg-\[\#7dffa2\] {
+  border-radius: 9999px !important;
+}
+
+/* Warning badges and alerts mapping */
+.bg-\[\#ffda3f\]\/10 {
+  background-color: rgba(251, 191, 36, 0.1) !important;
+  border-color: rgba(251, 191, 36, 0.3) !important;
+  color: #fbbf24 !important;
+}
+
+/* Danger alerts mapping */
+.bg-\[\#93000a\] {
+  background-color: rgba(239, 68, 68, 0.1) !important;
+  border: 1px solid rgba(239, 68, 68, 0.3) !important;
+  color: #f87171 !important;
+}
+
+.bg-\[\#93000a\]\/10, .bg-\[\#93000a\]\/20, .bg-\[\#93000a\]\/5 {
+  background-color: rgba(239, 68, 68, 0.1) !important;
+  border-color: rgba(239, 68, 68, 0.25) !important;
+  color: #f87171 !important;
+}
+
+/* Success status indicators mapping */
+.bg-\[\#7dffa2\]\/10, .bg-\[\#05e777\]\/10 {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+  border-color: rgba(16, 185, 129, 0.25) !important;
+  color: #34d399 !important;
+}
+
+.text-\[\#7dffa2\], .text-\[\#05e777\] {
+  color: #34d399 !important;
+}
+
+.bg-\[\#7dffa2\], .bg-\[\#05e777\] {
+  background-color: #10b981 !important;
+}
+
+.text-\[\#ffda3f\] {
+  color: #fbbf24 !important;
+}
+
+.text-\[\#ffb4ab\] {
+  color: #f87171 !important;
+}
+
+/* Quick selections on dropdown elements */
+select {
+  border-radius: 0.5rem !important;
+  border-color: rgba(39, 39, 42, 0.8) !important;
+}

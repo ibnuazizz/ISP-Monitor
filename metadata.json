@@ -1,0 +1,6 @@
+{
+  "name": "ISP Operations Center",
+  "description": "An industrial-grade, highly precise, and authoritative Network Operations Center (NOC) dashboard designed for 24/7 ISP network, device, subscriber, and alarm monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
